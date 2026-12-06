@@ -11,7 +11,7 @@ Steps run in this order:
 | Xcode CLT | [lib.sh](lib.sh) | Installs the Command Line Tools if missing and waits for the installer to finish |
 | zsh | [dev/zsh/install.sh](dev/zsh/install.sh) | Oh My Zsh, the `zsh-autosuggestions` and `zsh-syntax-highlighting` plugins, the `albino` theme, `.zshrc`, `.zshenv`, `.hushlogin` |
 | Homebrew | [dev/brew/install.sh](dev/brew/install.sh) | Installs Homebrew non-interactively, then `brew upgrade` |
-| CLI tools | [dev/tools/install.sh](dev/tools/install.sh) | wget, jq, yq, htop, cmake, ngrok, cloudflared, jump, uv, bun, jenv, Claude, Claude Code, Codex, [myagents](https://github.com/RashadAnsari/myagents), free-claude-code |
+| CLI tools | [dev/tools/install.sh](dev/tools/install.sh) | wget, jq, yq, htop, cmake, ngrok, cloudflared, jump, uv, bun, jenv, Claude, Claude Code, Codex, [myagents](https://github.com/RashadAnsari/myagents) |
 | Go | [dev/go/install.sh](dev/go/install.sh) | Go, plus its env vars in `~/.zshenvs/go` |
 | git | [dev/git/install.sh](dev/git/install.sh) | `.gitconfig`, plus `rebase-main` / `rebase-master` aliases |
 | SSH | [dev/ssh/install.sh](dev/ssh/install.sh) | Generates `~/.ssh/id_rsa` if it doesn't exist |
