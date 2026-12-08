@@ -9,6 +9,7 @@ brew install telnet
 brew install cmake
 brew install ngrok
 brew install cloudflared
+brew install thefuck
 
 # jump
 brew install jump
@@ -30,3 +31,8 @@ brew install jenv
 echo 'eval "$(jenv init -)"' >> $HOME/.zshrc
 eval "$(jenv init -)"
 jenv enable-plugin export
+
+# thefuck
+echo 'alias f="fuck"' >> $HOME/.zshrc
+echo 'eval "$(thefuck --alias)"' >> $HOME/.zshrc
+
