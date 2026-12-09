@@ -23,7 +23,6 @@ curl -fsSL https://raw.githubusercontent.com/RashadAnsari/myagents/master/instal
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # bun
-brew tap oven-sh/bun
 brew install bun
 
 # jenv
