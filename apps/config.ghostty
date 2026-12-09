@@ -24,3 +24,10 @@ command = /bin/zsh
 copy-on-select = clipboard
 tab-inherit-working-directory = true
 split-inherit-working-directory = true
+
+# Keys
+# Switch tabs with Cmd+Shift+Left/Right instead of Cmd+Shift+[ and ]
+keybind = super+shift+bracket_left=unbind
+keybind = super+shift+bracket_right=unbind
+keybind = super+shift+arrow_left=previous_tab
+keybind = super+shift+arrow_right=next_tab
