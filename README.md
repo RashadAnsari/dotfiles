@@ -35,7 +35,7 @@ Run it as yourself, not with `sudo`: the Homebrew installer refuses to run as ro
 
 ## Before you run it
 
-It **replaces** `~/.zshrc`, `~/.zshenv`, `~/.gitconfig` and `~/.hyper.js`, so back up your own versions first. Running it again is safe: the shell files are reset before anything is added to them.
+It **replaces** `~/.zshrc`, `~/.zshenv`, `~/.gitconfig` and `~/.config/ghostty/config.ghostty`, so back up your own versions first. Running it again is safe: the shell files are reset before anything is added to them.
 
 ## Other config
 
