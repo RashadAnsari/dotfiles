@@ -7,29 +7,7 @@ font-size = 20
 font-feature = -calt, -liga, -dlig
 
 # Colors
-foreground = #ffffff
-background = #000000
-cursor-color = #ffffff
-cursor-text = #000000
-# Pink selection, blended on black (Ghostty takes no transparency here)
-selection-background = #4a0845
-
-palette = 0=#000000
-palette = 1=#c51e14
-palette = 2=#1dc121
-palette = 3=#c7c329
-palette = 4=#3b6ff5
-palette = 5=#c839c5
-palette = 6=#20c5c6
-palette = 7=#c7c7c7
-palette = 8=#686868
-palette = 9=#fd6f6b
-palette = 10=#67f86f
-palette = 11=#fffa72
-palette = 12=#6a76fb
-palette = 13=#fd7cfc
-palette = 14=#68fdfe
-palette = 15=#ffffff
+theme = 0x96f
 
 # Cursor
 cursor-style = block
