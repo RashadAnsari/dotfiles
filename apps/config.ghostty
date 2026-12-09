@@ -1,0 +1,33 @@
+# https://ghostty.org/docs/config/reference
+
+# Font
+font-family = Menlo
+font-size = 20
+# Turn off ligatures (joined symbols like "=>")
+font-feature = -calt, -liga, -dlig
+
+# Colors
+theme = 0x96f
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+# Keep the block cursor at the prompt (shell integration would switch it to a bar)
+shell-integration-features = no-cursor
+
+# Window
+window-padding-x = 14
+window-padding-y = 12
+
+# Behavior
+command = /bin/zsh
+copy-on-select = clipboard
+tab-inherit-working-directory = true
+split-inherit-working-directory = true
+
+# Keys
+# Switch tabs with Cmd+Shift+Left/Right instead of Cmd+Shift+[ and ]
+keybind = super+shift+bracket_left=unbind
+keybind = super+shift+bracket_right=unbind
+keybind = super+shift+arrow_left=previous_tab
+keybind = super+shift+arrow_right=next_tab

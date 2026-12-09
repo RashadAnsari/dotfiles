@@ -1,8 +1,9 @@
 #!/bin/zsh
 
-brew install --cask hyper
-rm -rf $HOME/.hyper.js
-cp ./apps/.hyper.js $HOME/.hyper.js
+brew install --cask ghostty
+mkdir -p $HOME/.config/ghostty
+rm -f $HOME/.config/ghostty/config $HOME/.config/ghostty/config.ghostty
+cp ./apps/config.ghostty $HOME/.config/ghostty/config.ghostty
 
 # Personal
 brew install --cask google-chrome
